@@ -1,56 +1,99 @@
-Privacy Policy
-Alexandrov Sergey built the Notes app as a Free app. This SERVICE is provided by Alexandrov Sergey at no cost and is intended for use as is.
+# Privacy Policy: Notes (Заметки)
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Effective date: 26 December 2026. Applies to the Android app "Notes" ("Заметки", `ru.alexandrovsergey.notes`), version 3.0 and newer, published on Google Play by SmolAppDev (Alexandrov Sergey).
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+[Русская версия ниже](#политика-конфиденциальности-заметки)
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Notes unless otherwise defined in this Privacy Policy.
+## In short
 
-Information Collection and Use
+Your notes stay on your phone. The developer cannot see them. There is no account, no advertising and no usage analytics in the app. The app sends only crash reports.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information, including but not limited to the type of mobile device you use, your mobile devices unique device ID, advertising ID, your mobile operating system. The information that I request will be retained on your device and is not collected by me in any way.
+## Your notes
 
-The app does use third party services that may collect information used to identify you.
+Notes, lists, groups, reminders and settings are stored in the app's private storage on your device. They are not sent to the developer.
 
-Link to privacy policy of third party service providers used by the app
+Your notes leave the app only when:
 
-Google Play Services
-Firebase Analytics
-Log Data
+- you share a note or save all notes to a file. You choose the app or the place that receives them;
+- backup is turned on in your Android settings. Android then keeps a copy of the app's data in your own Google account, under Google's terms. You can turn it off in the settings of your phone.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+## Crash reports
 
-Cookies
+If the app crashes or meets an error, Firebase Crashlytics, a service of Google, receives a technical report. It contains:
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+- where in the code the error happened, and when;
+- the device model, the Android version, the app version, and the state of memory and storage;
+- random identifiers of this installation of the app. They are not linked to your name, email or phone number.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+The report is not meant to contain the text of your notes, and the app does not add it. The reports are used only to find and fix errors. They are sent over an encrypted connection and are deleted by Google after 90 days.
 
-Service Providers
+More about this service: [Privacy and Security in Firebase](https://firebase.google.com/support/privacy), [Google Privacy Policy](https://policies.google.com/privacy).
 
-I may employ third-party companies and individuals due to the following reasons:
+The data is not sold and is not passed to anyone else.
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-I want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## Permissions
 
-Security
+- Notifications, exact alarms, vibration, start after reboot: to show reminders on time.
+- Internet and network state: to send crash reports.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+## Deleting your data
 
-Links to Other Sites
+Notes in the trash are deleted forever after 30 days, or at once if you empty the trash. Uninstalling the app deletes everything it stored on the device. A copy made by Android backup can be deleted in your Google account.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+## Children
 
-Changes to This Privacy Policy
+The app is not directed at children and does not knowingly collect personal data from them.
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+## Changes and contact
 
-Contact Us
+If this policy changes, the new text will be published on this page with a new date. Questions can be sent to the developer's email shown on the app's page in Google Play.
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me.
+---
 
-This privacy policy page was created at privacypolicytemplate.net and modified/generated by App Privacy Policy Generator
+# Политика конфиденциальности: Заметки
+
+Действует с 26 декабря 2026 года. Относится к приложению для Android «Заметки» (`ru.alexandrovsergey.notes`) версии 3.0 и новее, которое публикует в Google Play SmolAppDev (Alexandrov Sergey).
+
+## Коротко
+
+Ваши заметки остаются на вашем телефоне, разработчик их не видит. В приложении нет регистрации, рекламы и сбора статистики. Оно отправляет только отчёты о сбоях.
+
+## Ваши заметки
+
+Заметки, списки, группы, напоминания и настройки хранятся в закрытой памяти приложения на вашем устройстве. Разработчику они не отправляются.
+
+Заметки покидают приложение, только когда:
+
+- вы делитесь заметкой или сохраняете все заметки в файл. Куда их отправить, выбираете вы;
+- в настройках Android включено резервное копирование. Тогда Android хранит копию данных приложения в вашем собственном аккаунте Google на условиях Google. Его можно отключить в настройках телефона.
+
+## Отчёты о сбоях
+
+Если приложение аварийно закрылось или столкнулось с ошибкой, сервис Google Firebase Crashlytics получает технический отчёт. В нём:
+
+- место в коде, где произошла ошибка, и время;
+- модель устройства, версии Android и приложения, состояние памяти и хранилища;
+- случайные идентификаторы этой установки приложения. Они не связаны с вашим именем, почтой или номером телефона.
+
+Отчёт не предназначен для текста заметок, и приложение его туда не добавляет. Отчёты нужны только для поиска и исправления ошибок. Они передаются по зашифрованному соединению и удаляются Google через 90 дней.
+
+Подробнее о сервисе: [Конфиденциальность в Firebase](https://firebase.google.com/support/privacy), [Политика конфиденциальности Google](https://policies.google.com/privacy).
+
+Данные не продаются и не передаются никому другому.
+
+## Разрешения
+
+- Уведомления, точные будильники, вибрация, запуск после перезагрузки: чтобы вовремя показывать напоминания.
+- Интернет и состояние сети: чтобы отправлять отчёты о сбоях.
+
+## Удаление данных
+
+Заметки в корзине удаляются навсегда через 30 дней или сразу, если очистить корзину. При удалении приложения стирается всё, что оно хранило на устройстве. Копию, созданную Android, можно удалить в своём аккаунте Google.
+
+## Дети
+
+Приложение не предназначено специально для детей и сознательно не собирает их личные данные.
+
+## Изменения и связь
+
+Если политика изменится, новый текст появится на этой странице с новой датой. Вопросы можно отправить на почту разработчика, указанную на странице приложения в Google Play.
